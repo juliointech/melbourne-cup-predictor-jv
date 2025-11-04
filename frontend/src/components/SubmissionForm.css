@@ -1,0 +1,74 @@
+.submission-form {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.submission-form .form-group {
+  margin-bottom: 25px;
+}
+
+.submission-form .form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.submission-form .form-group input,
+.submission-form .form-group select,
+.submission-form .form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.submission-form .form-group input:focus,
+.submission-form .form-group select:focus,
+.submission-form .form-group textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.submission-form .form-group textarea {
+  resize: vertical;
+}
+
+.submission-form .form-group select {
+  cursor: pointer;
+}
+
+.helper-text {
+  margin-top: 5px;
+  font-size: 0.85rem;
+  color: #666;
+  font-style: italic;
+}
+
+.submission-form .submit-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.submission-form .submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.submission-form .submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
