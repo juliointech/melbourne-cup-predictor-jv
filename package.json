@@ -1,0 +1,22 @@
+{
+  "name": "melbourne-cup-predictor",
+  "version": "1.0.0",
+  "description": "AI Melbourne Cup Predictor with Monte Carlo simulation",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build",
+    "netlify-build": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/juliointech/melbourne-cup-predictor-jv.git"
+  },
+  "keywords": [
+    "melbourne-cup",
+    "horse-racing",
+    "prediction",
+    "monte-carlo"
+  ],
+  "author": "juliointech",
+  "license": "MIT"
+}
+

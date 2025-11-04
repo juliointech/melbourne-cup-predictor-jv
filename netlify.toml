@@ -1,0 +1,25 @@
+[build]
+  command = "cd frontend && npm install && npm run build"
+  publish = "frontend/dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+# API redirects - proxy API calls to Netlify functions
+[[redirects]]
+  from = "/api/horses"
+  to = "/.netlify/functions/horses"
+  status = 200
+
+[[redirects]]
+  from = "/api/predictions"
+  to = "/.netlify/functions/predictions"
+  status = 200
+
+# Catch-all for React Router
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
